@@ -1,0 +1,9 @@
+{
+  "name": "cidade-conectada",
+  "version": "1.0.0",
+  "description": "Cidade Conectada — Operação Rede Viva (servidor do modo online)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}
